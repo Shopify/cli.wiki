@@ -20,7 +20,7 @@ async function generateSidebar() {
 
 `
   for (const [category, pageTitles] of Object.entries(files)) {
-    outString += `* ${category}\n`
+    outString += `## ${category}\n`
     const subcats = {}
     pageTitles.forEach((pageTitle) => {
       if (pageTitle.split(':-').length > 1) {
@@ -28,13 +28,13 @@ async function generateSidebar() {
         if (!subcats[subcat]) subcats[subcat] = []
         subcats[subcat].push(actualPagetitle)
       } else {
-        outString += `  * [${spaced(pageTitle)}](./${dashed(category)}:-${pageTitle})\n`
+        outString += `* [${spaced(pageTitle)}](./${dashed(category)}:-${pageTitle})\n`
       }
     })
     for (const [subcategory, pageTitles] of Object.entries(subcats)) {
-      outString += `  * ${subcategory}\n`
+      outString += `* ${subcategory}\n`
       pageTitles.forEach((pageTitle) => {
-        outString += `    * [${spaced(pageTitle)}](./${dashed(category)}:-${dashed(subcategory)}:-${pageTitle})\n`
+        outString += `  * [${spaced(pageTitle)}](./${dashed(category)}:-${dashed(subcategory)}:-${pageTitle})\n`
       })
     }
   }
