@@ -1,6 +1,7 @@
 The module `output` provides a set of utilities for presenting information to the user.
 
 > :exclamation: **`console.log`**
+>
 > Refrain from using the `console` APIs as the ESLint setup suggests. The interfacing through the `output` module allows achieving consistent formatting and capturing the output in tests to run expectations on it.
 
 ## API
@@ -35,6 +36,7 @@ output.info("Starting the HTTP server...")
 ```
 
 > :bulb: **`console.log`**
+>
 > `output.info` supersedes the well-known `console.log`.
 
 ### `output.success`

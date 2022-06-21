@@ -51,10 +51,12 @@ export interface Question {
 }
 ```
 > :bulb: **Question properties**
+>
 > `default` only affects Input types as the default answer |
 > `choices` only affects Select types as the array of options.
 
 > :bulb: **Validation**
+>
 > If a `validate` function is provided, it may return a boolean or a string. If a string is returned it will be used as the validation error message.
 
 #### Output
