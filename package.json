@@ -9,6 +9,6 @@
     "fast-glob": "^3.2.11"
   },
   "scripts": {
-    "generateSidebar": "./generateSidebar.js"
+    "generate-sidebar": "./generateSidebar.js"
   }
 }
