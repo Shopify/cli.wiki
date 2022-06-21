@@ -1,0 +1,14 @@
+{
+  "name": "@shopify/cli-wiki",
+  "version": "1.0.0",
+  "main": "generateSidebar.js",
+  "repository": "git@github.com:Shopify/shopify-cli-next.wiki.git",
+  "author": "Ariel Caplan <ariel.caplan@shopify.com>",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "fast-glob": "^3.2.11"
+  },
+  "scripts": {
+    "generateSidebar": "./generateSidebar.js"
+  }
+}

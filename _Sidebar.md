@@ -1,3 +1,14 @@
-  * [Information for Contributors](./contributors-introduction)
-    * [Architecture](./contributors-architecture)
-  * [cli-kit Documentation](./kit-introduction)
+* Contributors
+  * [Architecture](./Contributors:-Architecture)
+  * [Code-patterns](./Contributors:-Code-patterns)
+  * [Debugging](./Contributors:-Debugging)
+  * [ESLint-rules](./Contributors:-ESLint-rules)
+  * [FAQ](./Contributors:-FAQ)
+  * [Introduction](./Contributors:-Introduction)
+  * [Principles](./Contributors:-Principles)
+  * [Release](./Contributors:-Release)
+  * [Testing-strategy](./Contributors:-Testing-strategy)
+  * [Troubleshooting](./Contributors:-Troubleshooting)
+  * [UI-and-DX](./Contributors:-UI-and-DX)
+* Decision Record
+* Kit
