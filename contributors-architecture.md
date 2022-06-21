@@ -14,9 +14,9 @@ Modularization also encourages clearly defined boundaries that leads to a better
 It's important to understand the responsibility of each of the packages to ensure new code is placed in the right package,
 and that you can find the component you are looking for more easily. The image below shows an overview of the stack:
 
-<div style={{textAlign: 'center'}}>
+<div style="textAlign: 'center'">
   <img
-    src={require('./assets/stack.png').default}
+    src="assets-stack.png"
     alt="Example banner"
     width="500"
   />
