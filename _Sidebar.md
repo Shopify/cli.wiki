@@ -1,14 +1,14 @@
 * Contributors
   * [Architecture](./Contributors:-Architecture)
-  * [Code-patterns](./Contributors:-Code-patterns)
+  * [Code patterns](./Contributors:-Code-patterns)
   * [Debugging](./Contributors:-Debugging)
-  * [ESLint-rules](./Contributors:-ESLint-rules)
+  * [ESLint rules](./Contributors:-ESLint-rules)
   * [FAQ](./Contributors:-FAQ)
   * [Introduction](./Contributors:-Introduction)
   * [Principles](./Contributors:-Principles)
   * [Release](./Contributors:-Release)
-  * [Testing-strategy](./Contributors:-Testing-strategy)
+  * [Testing strategy](./Contributors:-Testing-strategy)
   * [Troubleshooting](./Contributors:-Troubleshooting)
-  * [UI-and-DX](./Contributors:-UI-and-DX)
+  * [UI and DX](./Contributors:-UI-and-DX)
 * Decision Record
 * Kit

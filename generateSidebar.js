@@ -12,13 +12,13 @@ async function generateSidebar() {
   }
   entries.forEach((entry) => {
     const [_, category, pageTitle] = entry.match(/(Contributors|Decision-Record|Kit):-(.*).md/)
-    files[category.replace(/-/, ' ')].push(pageTitle)
+    files[spaced(category)].push(pageTitle)
   })
   let outString = ''
   for (const [category, pageTitles] of Object.entries(files)) {
     outString += `* ${category}\n`
     pageTitles.forEach((pageTitle) => {
-      outString += `  * [${pageTitle}](./${category}:-${pageTitle})\n`
+      outString += `  * [${spaced(pageTitle)}](./${category}:-${pageTitle})\n`
     })
   }
   await writeFile('./_Sidebar.md', outString, err => {
@@ -27,6 +27,10 @@ async function generateSidebar() {
       return
     }
   })
+}
+
+function spaced(str) {
+  return str.replace(/-/g, ' ')
 }
 
 generateSidebar()
