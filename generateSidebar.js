@@ -18,7 +18,7 @@ async function generateSidebar() {
   for (const [category, pageTitles] of Object.entries(files)) {
     outString += `* ${category}\n`
     pageTitles.forEach((pageTitle) => {
-      outString += `  * [${spaced(pageTitle)}](./${category}:-${pageTitle})\n`
+      outString += `  * [${spaced(pageTitle)}](./${dashed(category)}:-${pageTitle})\n`
     })
   }
   await writeFile('./_Sidebar.md', outString, err => {
@@ -31,6 +31,10 @@ async function generateSidebar() {
 
 function spaced(str) {
   return str.replace(/-/g, ' ')
+}
+
+function dashed(str) {
+  return str.replace(/ /g, '-')
 }
 
 generateSidebar()
