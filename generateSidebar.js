@@ -7,8 +7,8 @@ async function generateSidebar() {
   const entries = await glob(['./(Contributors|Decision-Record|Kit)*.md'])
   const files = {
     'Contributors': [],
+    'Kit': [],
     'Decision Record': [],
-    'Kit': []
   }
   entries.forEach((entry) => {
     const [_, category, pageTitle] = entry.match(/(Contributors|Decision-Record|Kit):-(.*).md/)
