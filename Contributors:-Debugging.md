@@ -1,7 +1,3 @@
----
-title: Debugging
----
-
 ## Using VS Code
 
 The CLI works well with VS Code's built-in debugger -- feel free to use breakpoints across the constituent packages and Typescript files.

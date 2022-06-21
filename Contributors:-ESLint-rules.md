@@ -1,7 +1,3 @@
----
-title: ESLint rules
----
-
 To ensure the contributions to the project follow the conventions,
 the project leverages [ESLint](https://eslint.org/) with third-party and local rules.
 This page contains a list of all the local rules alongside the convention they enforce.

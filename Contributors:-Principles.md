@@ -1,8 +1,3 @@
----
-title: Principles
----
-
-
 ## Zero configuration
 
 Surfacing too much configuration to the users opens the door for creating strong dependencies with internal components of the CLI

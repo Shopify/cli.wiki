@@ -1,7 +1,3 @@
----
-title: Architecture
----
-
 The Shopify CLI is written in [Typescript](https://www.typescriptlang.org/) and targets Node versions above 14.
 We settled on a **Javascript-based** stack because it aligns with the programming language used to build for the platform,
 and allows having a strongly-typed contract with web tooling that's necessary to compile and optimize projects for deployment.

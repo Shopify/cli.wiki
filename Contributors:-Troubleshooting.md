@@ -1,8 +1,3 @@
----
-title: Troubleshooting
----
-
-
 ## Vitest Mocking
 
 We found out some issues with Vitest mocks, here is a list of detected problems and the solutions/workarounds:

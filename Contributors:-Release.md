@@ -1,7 +1,3 @@
----
-title: Release
----
-
 # Release process
 
 ## Process

@@ -1,7 +1,3 @@
----
-title: Testing strategy
----
-
 **Non-tested code has no space in this project.**
 There's a lot of literature around why testing is necessary for software projects.
 Still, we'd like to call out why we consider it essential in the context of the CLI:
