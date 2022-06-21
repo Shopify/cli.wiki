@@ -58,6 +58,7 @@ it("writes", async () => {
 ```
 
 > :bulb: **Given/When/Then**
+>
 > We recommend grouping the test steps following [Gherkin](https://cucumber.io/docs/gherkin/reference/)'s blocks, given, when, and using code comments. That makes the code test easier to parse visually.
 
 > :exclamation: **Tests and promises**

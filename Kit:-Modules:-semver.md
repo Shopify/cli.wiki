@@ -1,7 +1,3 @@
----
-title: semver
----
-
 The `semver` provides utilities for working with [Semantic Versions](https://semver.org/).
 
 

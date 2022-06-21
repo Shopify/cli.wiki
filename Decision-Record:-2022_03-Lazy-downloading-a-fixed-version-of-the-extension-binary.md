@@ -1,7 +1,3 @@
----
-title: 03.2022 Lazy-downloading a fixed version of the extensions binary
----
-
 Before the work on the Shopify CLI 3.0,
 the extensions group developed a [CLI](https://github.com/shopify/shopify-cli-extensions)
 for building and serving extensions.

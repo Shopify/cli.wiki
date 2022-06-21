@@ -1,7 +1,3 @@
----
-title: 05.2022 Ids' persistence
----
-
 Initial user testing showed that the configuration files are not the ideal place for storing extensions and app identifiers during development.
 Since it's common for every developer to use different apps, persisting the ids in the configuration files leads to git diffs that developers
 might end up including in their commits by mistake. This led us to revisit our approach.

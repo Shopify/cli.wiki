@@ -1,7 +1,3 @@
----
-title: 01.2022 Unified dependency graph
----
-
 ### The problem
 
 Before the Shopify CLI 3.0 the transitive dependencies that the CLI required for building scripts and extensions were **dependencies of the blocks**. For example:

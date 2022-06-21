@@ -3,5 +3,6 @@ It plays a role similar to [Polaris](https://polaris.shopify.com/) but in the co
 achieving a **consistent developer experience** (DX) across the board.
 
 > 👩‍💻 **Contributing**
+>
 > If you've come up with a pattern, principle, or idea that you think our CLI experiences could benefit from,
 don't hesitate to open a pull request in the repository and let's discuss it.

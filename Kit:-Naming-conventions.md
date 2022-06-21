@@ -1,7 +1,3 @@
----
-title: Naming conventions
----
-
 ## Reserved commands and flags
 
 We’ve designated a list of globally reserved flags to keep common developer commands consistent across the CLI, regardless of module. This doesn't mean that every option needs to be implemented in every module; it means that if your module does implement a feature on this list, then it should use these conventions.

@@ -1,5 +1,5 @@
 The [Shopify CLI](https://github.com/shopify/cli) is the tool developers use to build apps and storefronts for the [Shopify platform](https://shopify.dev).
-This website contains documentation that's useful for contributors of the project.
+This wiki contains documentation that's useful for contributors of the project.
 
 ### Requirements
 

@@ -1,7 +1,3 @@
----
-title: 02.2022 Incremental builds with Nx
----
-
 Up to this point,
 the execution of the CLIs in development required doing clean builds of the CLIs and its dependencies through [Rollup](https://rollupjs.org/).
 The consequence of that was **longer development cycles**,

@@ -1,7 +1,3 @@
----
-title: checksum
----
-
 The `checksum` module provides utilities for validating [checksums](https://en.wikipedia.org/wiki/Checksum).
 
 ### `validateMD5`

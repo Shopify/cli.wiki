@@ -1,7 +1,3 @@
----
-title: 03.2022 The configuration's source of truth
----
-
 Before the rewrite of the CLI in NodeJS and when app development was not unified,
 app and extension configuration was scattered across several files.
 Some configuration lived in `.env` files, other in inconsistently-named YAML files like `extension.config.yml` and `.shopify-cli.yml`.

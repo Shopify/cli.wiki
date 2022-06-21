@@ -1,7 +1,3 @@
----
-title: dependency
----
-
 The `dependency` module provides utilities for interacting with the dependency management area of the environment.
 
 

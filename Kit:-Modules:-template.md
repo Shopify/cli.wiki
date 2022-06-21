@@ -1,7 +1,3 @@
----
-title: template
----
-
 The `template` modules provide utilities to use the [Liquid template engine](https://shopify.github.io/liquid/) to parse in-memory templates and templates that live in the file system.
 
 
