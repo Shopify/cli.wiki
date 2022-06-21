@@ -17,9 +17,22 @@ async function generateSidebar() {
   let outString = '<img src="https://github.com/Shopify/shopify-cli/raw/main/assets/logo.png" alt="Shopify logo" width="150"><br/>\n\n'
   for (const [category, pageTitles] of Object.entries(files)) {
     outString += `* ${category}\n`
+    const subcats = {}
     pageTitles.forEach((pageTitle) => {
-      outString += `  * [${spaced(pageTitle)}](./${dashed(category)}:-${pageTitle})\n`
+      if (pageTitle.split(':-').length > 1) {
+        const [_, subcat, actualPagetitle] = pageTitle.match(/(.*?):-(.*)/)
+        if (!subcats[subcat]) subcats[subcat] = []
+        subcats[subcat].push(actualPagetitle)
+      } else {
+        outString += `  * [${spaced(pageTitle)}](./${dashed(category)}:-${pageTitle})\n`
+      }
     })
+    for (const [subcategory, pageTitles] of Object.entries(subcats)) {
+      outString += `  * ${subcategory}\n`
+      pageTitles.forEach((pageTitle) => {
+        outString += `    * [${spaced(pageTitle)}](./${dashed(category)}:-${dashed(subcategory)}:-${pageTitle})\n`
+      })
+    }
   }
   await writeFile('./_Sidebar.md', outString, err => {
     if (err) {
