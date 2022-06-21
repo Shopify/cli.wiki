@@ -14,7 +14,7 @@ async function generateSidebar() {
     const [_, category, pageTitle] = entry.match(/(Contributors|Decision-Record|Kit):-(.*).md/)
     files[spaced(category)].push(pageTitle)
   })
-  let outString = ''
+  let outString = '<img src="https://github.com/Shopify/shopify-cli/raw/main/assets/logo.png" alt="Shopify logo" width="150"><br/>\n\n'
   for (const [category, pageTitles] of Object.entries(files)) {
     outString += `* ${category}\n`
     pageTitles.forEach((pageTitle) => {

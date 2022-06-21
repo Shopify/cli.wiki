@@ -1,3 +1,5 @@
+<img src="https://github.com/Shopify/shopify-cli/raw/main/assets/logo.png" alt="Shopify logo" width="150"><br/>
+
 * Contributors
   * [Architecture](./Contributors:-Architecture)
   * [Code patterns](./Contributors:-Code-patterns)
