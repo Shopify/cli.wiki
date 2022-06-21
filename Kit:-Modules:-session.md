@@ -1,7 +1,3 @@
----
-title: session
----
-
 The `session` module provides an interface to ensure that the user is authenticated and to obtain tokens for each API as needed.
 
 
@@ -43,9 +39,8 @@ const token = await session.ensureAuthenticatedStorefront(scopes)
 It returns a `Promise<string>` that resolves with the Storefront token.
 
 
-:::tip Session caching
-If the user has never logged in before, the CLI will open a browser to authenticate them. We cache and refresh the identity token, so that should only happen once.
-:::
+> :bulb: **Session caching**
+> If the user has never logged in before, the CLI will open a browser to authenticate them. We cache and refresh the identity token, so that should only happen once.
 
 ### `ensureAuthenticatedPartners`
 
@@ -59,13 +54,11 @@ const scopes = []
 const token = await session.ensureAuthenticatedPartners(scopes)
 ```
 
-:::info Token-based authentication
-If `SHOPIFY_CLI_PARTNERS_TOKEN` exists in the Environment, session will use that token and exchange it for a valid Partners API token ignoring any previously existing session for partners.
-:::
+> :bulb: **Token-based authentication**
+> If `SHOPIFY_CLI_PARTNERS_TOKEN` exists in the Environment, session will use that token and exchange it for a valid Partners API token ignoring any previously existing session for partners.
 
-:::caution Token-based authentication and scopes
-If you use SHOPIFY_CLI_PARTNERS_TOKEN any extra scope will be ignored as the token has already a set of scopes associated to it.
-:::
+> :exclamation: **Token-based authentication and scopes**
+> If you use SHOPIFY_CLI_PARTNERS_TOKEN any extra scope will be ignored as the token has already a set of scopes associated to it.
 
 #### Input
 

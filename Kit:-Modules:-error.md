@@ -1,7 +1,3 @@
----
-title: error
----
-
 Errors **can happen and will happen** and thus we need must design our code to handle them gracefully and present users with clear and actionable error messages.
 Cryptic errors that expose internals of the CLI frustrate developers and increase the support toil.
 To help with that,
@@ -37,9 +33,8 @@ and think about the message you'd expect.
 Also think about what steps you'd expect the CLI to tell you to try to fix or workaround the issue.
 Then craft the error, and make sure we have [tests](/testing-strategy) in place to ensure there are no future regressions in that scenario.
 
-:::tip Showing stacktraces
-If users want to opt into seeing the stacktraces, they can call the CLI with the environment variable `SHOPIFY_CONFIG=debug`.
-:::
+> :bulb: **Showing stacktraces**
+> If users want to opt into seeing the stacktraces, they can call the CLI with the environment variable `SHOPIFY_CONFIG=debug`.
 
 ### Don't catch `Abort` and `Bug` errors
 

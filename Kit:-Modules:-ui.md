@@ -1,7 +1,3 @@
----
-title: ui
----
-
 The `ui` modules provide utilities to prompt the user for information via terminal.
 
 
@@ -54,14 +50,12 @@ export interface Question {
   result?: (value: string) => string | boolean // Format the final submitted value before it is returned.
 }
 ```
-:::info Question properties
-`default` only affects Input types as the default answer |
-`choices` only affects Select types as the array of options.
-:::
+> :bulb: **Question properties**
+> `default` only affects Input types as the default answer |
+> `choices` only affects Select types as the array of options.
 
-:::tip Validation
-If a `validate` function is provided, it may return a boolean or a string. If a string is returned it will be used as the validation error message.
-:::
+> :bulb: **Validation**
+> If a `validate` function is provided, it may return a boolean or a string. If a string is returned it will be used as the validation error message.
 
 #### Output
 
