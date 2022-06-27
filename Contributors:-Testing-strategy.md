@@ -99,3 +99,11 @@ Each `.feature` file under `features/` group of scenarios has something in commo
 > :bulb: Try to make them as generic as possible by using regular expressions when defining steps. That way, your steps can easily be reused by other scenarios.
 
 > :bulb: If your scenario relies on a global state, for example, storing a file in the user's environment, adjust the implementation to control the state's location from the acceptance tests. This is extremely important to prevent flakiness.
+
+## Github Actions
+Before being able to marge a PR, it must pass all CI checks executed in Github Actions.
+
+The jobs will detect what packages have changed in that PR and execute the tests only for those.
+If you want to execute all the tests for all the packages you can manually schedule a workflow through `Actions -> shopify-cli -> Run workflow`
+
+There you can choose the branch and a custom command to send to `nx`, by default the command is `affected` which means only affected packages will be run. You can use `run-many --all` to run all packages instead.
