@@ -79,16 +79,15 @@ If you need to output a new line, you can use the `output.newline()` interface.
 
 ## Testing
 
-Because mocking the output and running expectations on the content that we output to the user is a common need when writing tests, we provide a utility from `@shopify/cli-testing` to facilitate writing those tests:
+Because mocking the output and running expectations on the content that we output to the user is a common need when writing tests, we provide a utility from `@shopify/cli-kit` to facilitate writing those tests:
 
 ```ts
 import {it, expect} from 'vitest'
-import {outputMocker} from '@shopify/cli-testing'
-import {output} from '@shopify/cli-kit'
+import {output, outpurMocker} from '@shopify/cli-kit'
 
 it('outputs hello world', () => {
   // Given
-  const outputMock = outputMocker.mockAndCapture()
+  const outputMock = outputMocker.mockAndCaptureOutput()
 
   // When
   output.info('Hello world')
